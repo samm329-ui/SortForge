@@ -1,0 +1,27 @@
+{
+  "name": "sortforge",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev:bridge": "cd apps/bridge && npm run dev",
+    "dev:web": "cd apps/web && npm run dev",
+    "build:bridge": "cd apps/bridge && npm run build",
+    "build:web": "cd apps/web && npm run build",
+    "test:bridge": "cd apps/bridge && npm test",
+    "test:web": "cd apps/web && npm test",
+    "typecheck": "cd apps/bridge && npm run typecheck && cd ../web && npm run typecheck"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samm329-ui/SortForge.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/samm329-ui/SortForge/issues"
+  },
+  "homepage": "https://github.com/samm329-ui/SortForge#readme"
+}
