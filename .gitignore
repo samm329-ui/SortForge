@@ -1,0 +1,300 @@
+# Dependencies
+node_modules/
+/dist
+/build
+.cache
+
+# Testing and coverage
+coverage/
+.nyc_output/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+__MACOSX
+
+# Log files
+*.log
+*.log.*
+logs/
+
+# Runtime data
+pids/
+*.pid
+*.seed
+
+# Editor backups
+*~
+*.bak
+*.orig
+*.rej
+
+# Distribution archives
+*.tar
+*.gz
+*.zip
+
+# Intermediate build artifacts
+*.o
+*.a
+*.so
+
+# Crash reports
+*.crash
+
+# Runtime variable files
+*.data
+*.dll
+*.exe
+
+# Compiled Python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Temporary directories
+temp/
+tmp/
+
+# Runtime executables
+yarn*.lock
+package-lock.json
+
+# Local configuration files
+npm-debug.log*
+yarn-debug.log*
+yarn.lock
+
+# Editor
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Node.js specific
+*.pem
+*.key
+
+# Local files
+*.log*
+
+# Package manager
+*.mint
+*.spec
+
+# Log files
+*.log
+
+# Edit files
+*.doc
+*.wd
+
+# Database
+*.db
+
+# Application
+*.dat
+*.out
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Output
+_outputs/
+
+# Output
+*.dat
+*.json
+*.log*
+*.csv
+*.html
+
+# Generated files
+*.min.*
+*.generated.*
+
+# Maven
+target/
+
+# Gradle
+.gradle/
+.build
+
+# Ant
+build.xml
+
+# Java build files
+*.
+*.war
+*.rar
+
+# Emacs
+*.*~
+
+# Docker
+Dockerfile*
+*.docker*
+.Dockerfile
+
+# Conda
+.conda
+
+# Anaconda
+environment*.yml
+
+# Pipenv
+Pipfile*
+Pipfile*
+
+# Poetry
+poetry.lock
+
+# Bundler
+Gemfile.lock
+
+# Packages
+scratchpad
+
+# SDK
+venv/
+env/
+
+# Distributed packages
+*.egg
+*.eggs
+
+# Javascript packages
+
+# npm package lock
+
+# npm debug logs
+
+# Gatsby files
+.cache
+public
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Git
+.git
+
+# Cloud
+aws/
+
+# QuickTime
+*.mov
+
+# Excel
+*.xlsx
+
+# JSON
+
+# PostgreSQL
+*.pgsql*
+
+# SQLite
+*.sqlite*
+
+# Less
+*.css
+
+# CSS
+
+# Photos
+df-*d.
+
+# Word
+
+# Python
+*.py
+*.pyc
+*.pyo
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Issues
+*.issue
+*.issues
+
+# License
+LICENSE*
+
+# Build files
+Makefile
+
+# Configuration files
+*.config
+
+# Docker
+Dockerfile
+
+# Database
+*.db
+
+# Saved game files
+save/
+
+# Deployment
+*.package*
+
+# Permissions
+*.perm*
+
+# Google
+
+# Angular
+node_modules*
+*.node*
+
+# Nginx
+
+# Kubernetes
+
+# Terraform
+*.tf
+*.tfstate
+
+# Jekyll
+
+# TSV
+
+# WordPress
+
+# Log files
+*.log*
+
+# Plugin manager
+
+# Jekyll config
+
+# Pytest
+
+# Und tracked files
+
+
+PAUSE_REPORT.md 
+PRD.md 
+TAD.md
