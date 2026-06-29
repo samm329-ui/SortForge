@@ -59,10 +59,7 @@ Project/                           Project/
 
 ### Prerequisites
 
-| Requirement | Version | Link |
-|:-----------|:-------:|:----:|
-| Node.js | 18+ | [nodejs.org](https://nodejs.org) |
-| npm | (included) | — |
+None. `start.bat` automatically detects and installs Node.js if it's missing.
 
 ### Option 1 — Double-click to launch
 
@@ -70,7 +67,7 @@ Project/                           Project/
 start.bat
 ```
 
-Checks Node.js/npm, installs dependencies if needed, starts both servers, and opens the browser automatically.
+Auto-installs Node.js if needed, installs dependencies, starts both servers, and opens the browser automatically. Works out of the box for non-technical users.
 
 ### Option 2 — Manual start (two terminals)
 
@@ -201,6 +198,12 @@ SortForge/
 │   │   │   │   └── organizer-store.ts  # Zustand global state
 │   │   │   └── types/
 │   │   │       └── organizer.ts        # TypeScript interfaces
+│   │   ├── public/                    # Static assets
+│   │   │   ├── file.svg
+│   │   │   ├── globe.svg
+│   │   │   ├── next.svg
+│   │   │   ├── vercel.svg
+│   │   │   └── window.svg
 │   │   ├── package.json               # Next.js + React dependencies
 │   │   ├── tsconfig.json              # TypeScript config
 │   │   ├── next.config.ts             # Next.js config
@@ -245,11 +248,8 @@ SortForge/
 │       ├── package.json               # Zod dependency
 │       └── tsconfig.json              # TypeScript config
 │
-├── start.bat                          # One-click launcher
+├── start.bat                          # One-click launcher (auto-installs Node.js)
 ├── stop.bat                           # Server stopper
-├── PRD.md                             # Product Requirements Document
-├── TAD.md                             # Technical Architecture Document
-├── PAUSE_REPORT.md                    # Development status report
 ├── README.md                          # This file
 └── .gitignore                         # Git ignore rules
 ```
@@ -420,7 +420,7 @@ Zustand store (`organizer-store.ts`) manages:
 
 <table>
 <tr><th>Command</th><th>Location</th><th>Description</th></tr>
-<tr><td><code>start.bat</code></td><td>Root</td><td>One-click launcher — checks deps, installs, starts servers, opens browser</td></tr>
+<tr><td><code>start.bat</code></td><td>Root</td><td>One-click launcher — auto-installs Node.js, installs deps, starts servers, opens browser</td></tr>
 <tr><td><code>stop.bat</code></td><td>Root</td><td>Kills processes on ports 43125 and 3000, stops named windows</td></tr>
 <tr><td><code>npm run dev</code></td><td><code>apps/bridge</code></td><td>Start bridge in dev mode (tsx watch)</td></tr>
 <tr><td><code>npm run build</code></td><td><code>apps/bridge</code></td><td>Compile TypeScript to <code>dist/</code></td></tr>
